@@ -1,0 +1,20 @@
+{
+  "dataset": "PaySim1 synthetic mobile money transactions",
+  "source_url": "https://www.kaggle.com/datasets/ealaxi/paysim1",
+  "rows": 6362620,
+  "columns": 10,
+  "steps_min": 1,
+  "steps_max": 743,
+  "days": 31,
+  "fraud_cases": 8213,
+  "fraud_rate": 0.001290820448180152,
+  "flagged_fraud_cases": 16,
+  "total_amount": 1144392944759.77,
+  "fraud_amount": 12056415427.84,
+  "split_step": 355,
+  "train_rows_full": 5113884,
+  "train_rows_sampled": 453963,
+  "test_rows": 1248736,
+  "test_fraud_cases": 4250,
+  "random_seed": 42
+}
